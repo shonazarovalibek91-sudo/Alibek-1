@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Test Konstitutsiya / Huquq</title>
+  <link rel="shortcut icon" href="/pngtree-a-letter-logo-design-template-png-image_7597654.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- docx library for .docx export -->
+  <script src="https://unpkg.com/docx@8.3.0/build/index.umd.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+
+      <!-- Start screen -->
+      <div id="startScreen" class="screen active">
+        <div class="brand">
+          <div class="logo">TS</div>
+          <div>
+            <h1>Test Saytiga xush kelibsiz</h1>
+            <p class="muted">Ismingizni kiriting va test turini tanlang</p>
+          </div>
+        </div>
+
+        <label for="name">Ismingiz</label>
+        <input id="name" type="text" placeholder="Masalan: Alibek" />
+
+        <label for="category">Test turi</label>
+
+        <select id="category">
+          <option value="">-- Tanlang --</option>
+          <option value="konst">Konstitutsiya (O'zbekiston)</option>
+          <option value="huquq">8-Huquq (o‘quv)</option>
+          <div class="start-actions">
+            <button id="startBtn" class="btn btn-primary">Boshlash</button>
+          </div>
+        </div>
+      </select>
+      <div class="creator">
+          <h1>Creator  :</h1>
+           <a href="https://t.me/mvd_Ali">
+
+             <img src="/87413.png" width="55px" height="55px">
+           </a>
+        </div>
+
+
+      <!-- Quiz screen -->
+      <div id="quizScreen" class="screen">
+        <div class="header-row">
+          <div><strong>Ism:</strong> <span id="userName"></span></div>
+          <div class="progress-wrap">
+            <div id="progressBar" class="progress"><i id="progressFill"></i></div>
+            <div class="meta">Savol <span id="current">1</span>/<span id="total">30</span></div>
+          </div>
+        </div>
+
+        <div id="questionArea" class="question-area">
+          <h2 id="qText">Savol yuklanmoqda...</h2>
+          <div id="options" class="options" role="list"></div>
+        </div>
+
+        <div class="controls">
+          <button id="prevBtn" class="btn btn-ghost">Oldingi</button>
+          <button id="skipBtn" class="btn btn-skip">O‘tkazib yuborish</button>
+
+
+          <!-- finish is centered -->
+          <button id="finishBtn" class="btn btn-finish">Yakunlash</button>
+
+          <div class="right-controls">
+            <button id="nextBtn" class="btn btn-primary">Keyingi</button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Result screen -->
+      <div id="resultScreen" class="screen">
+        <h2>Natija</h2>
+        <p id="summary" class="muted"></p>
+        <div id="scoreBanner" class="scoreBanner">
+          <div>Sizning natija:</div>
+          <div class="score" id="scoreNum">0</div>
+        </div>
+        <div id="details" class="details"></div>
+
+        <div class="result-actions">
+    <button id="downloadDocx" class="btn btn-primary">.docx saqlash</button>
+    <button id="restartBtn" class="btn btn-ghost">Qayta boshlash</button>
+  </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
